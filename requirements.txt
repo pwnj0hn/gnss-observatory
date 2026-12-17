@@ -1,0 +1,3 @@
+textual>=0.80,<9
+pyserial>=3.5,<4
+pynmea2>=1.19,<2
