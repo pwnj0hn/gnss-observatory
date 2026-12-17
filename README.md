@@ -27,6 +27,4 @@ Default `/dev/ttyUSB0`, 115200 baud. Override with `-p /dev/ttyACM0 -b 9600`. Us
 
 Number keys 1–8 switch views when not editing an input. F freezes the display while ingestion continues, R resets analysis history, Q exits. Tabs can also be selected with the mouse. No recording, replay, simulated receiver, network server or persistent data storage. Histories are bounded in memory (about 5 minutes for signals, up to 3600 position samples). Waterfall displays the most recent samples fitting the terminal width. NMEA IDs and signal IDs depend on receiver firmware; missing C/N0 is shown as unknown. Mixed GN talker PRNs may be ambiguous. GSA associations expire after 10 seconds and satellite signal measurements after 15 seconds.
 
-## Testing status
 
-Python compilation and isolated datamotor smoke tests were run. Textual, pyserial and pynmea2 were unavailable in the build environment, so real serial communication and interactive UI have not been verified there.
